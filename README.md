@@ -6,7 +6,7 @@ Converta vários PDFs de uma vez, folheie as páginas antes de exportar e salve 
 
 ## Usar no Windows
 
-1. Na seção **Releases** do GitHub, abra a versão **v1.0.0** e baixe **ConversorPDF.exe** para Windows de 64 bits. O executável inclui o Python.
+1. Baixe [ConversorPDF.exe](downloads/ConversorPDF.exe) para Windows de 64 bits. O executável inclui o Python. Veja também as [notas da versão v1.0.0](https://github.com/yudizy7/Conversor-De-PDf/releases/tag/v1.0.0).
 2. Clique em **Adicionar PDFs** ou **Adicionar pasta**. Use **Anterior** e **Próxima** para conferir as páginas do PDF selecionado.
 3. Escolha o formato e a resolução. Clique em **Converter e salvar…** e selecione a pasta de saída.
 4. Ao terminar, clique em **Abrir destino**. As páginas recebem nomes como `pagina-001.png`. Se uma pasta de documento já existir, o conversor cria outra com um sufixo numérico.
