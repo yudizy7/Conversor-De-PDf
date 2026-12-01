@@ -1,8 +1,24 @@
 # PDF em imagens
 
-Converta vários PDFs de uma vez, folheie as páginas antes de exportar e salve uma imagem PNG ou JPG por página. Cada documento ganha sua própria pasta. O processamento acontece no seu computador.
+![Release](https://img.shields.io/badge/release-v1.0.0-blue)
+![Python](https://img.shields.io/badge/Python-3.12-yellow)
+![Plataforma](https://img.shields.io/badge/plataforma-Windows%2064--bit-lightgrey)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-AGPL--3.0-green)
+
+Converta vários PDFs de uma vez, folheie as páginas antes de exportar e salve uma imagem PNG ou JPG por página. Cada documento ganha sua própria pasta. O processamento acontece no seu computador, sem enviar nenhum arquivo para a internet.
 
 ![Fila de conversão com dois PDFs e prévia da página selecionada](docs/interface.png)
+
+## Funcionalidades
+
+- **Conversão em lote** — adicione vários PDFs ou uma pasta inteira de uma vez
+- **Prévia página a página** — confira cada página antes de exportar
+- **PNG ou JPG por página** — arquivos nomeados como `pagina-001.png`
+- **Resolução automática inteligente** — começa em 600 DPI e aumenta conforme a densidade das imagens de cada página
+- **Uma pasta por documento** — saída organizada, com sufixo numérico se a pasta já existir
+- **Processamento paralelo** — usa vários núcleos do processador para converter mais rápido
+- **Interface gráfica ou terminal** — use a janela do programa ou a linha de comando
+- **100% local** — nenhum PDF sai do seu computador
 
 ## Usar no Windows
 
@@ -45,6 +61,37 @@ No Windows x64, use o ambiente virtual acima e instale o Microsoft Visual C++ Re
 
 O resultado fica em `dist\ConversorPDF.exe`. O pacote inclui a interface, o renderizador, o ícone e os avisos de licença.
 
+## Tecnologias
+
+- **Python 3.12** — linguagem do aplicativo
+- **PyMuPDF / MuPDF** — renderização das páginas do PDF
+- **Tkinter (Tcl/Tk)** — interface gráfica
+- **PyInstaller** — geração do executável para Windows
+
+## Estrutura do projeto
+
+```
+Conversor-De-PDf/
+├── conversor_pdf.py        # Aplicativo (interface gráfica + terminal)
+├── ConversorPDF.spec       # Receita do PyInstaller para gerar o .exe
+├── conversor.ico           # Ícone do programa
+├── requirements.txt        # Dependência de execução (PyMuPDF)
+├── requirements-build.txt  # Dependências para gerar o executável
+├── docs/                   # Imagens da documentação
+├── downloads/              # Executável do Windows + checksum SHA-256
+├── licencas/               # Licenças dos componentes utilizados
+├── LICENSE                 # Licença do aplicativo (AGPL-3.0)
+└── README.md
+```
+
 ## Licença e código correspondente
 
 O conversor é distribuído sob a GNU Affero General Public License, versão 3. A tag `v1.0.0` identifica o código do aplicativo usado para gerar a primeira release. As versões e fontes do renderizador e dos demais componentes estão documentadas junto das licenças. [Licença do aplicativo](LICENSE) · [Componentes e fontes](licencas/README.md)
+
+## Autor
+
+**Yudi Sardinha** — desenvolvedor em Belém, PA, estudante de Análise e Desenvolvimento de Sistemas na Estácio.
+
+- GitHub: [@yudizy7](https://github.com/yudizy7)
+- LinkedIn: [linkedin.com/in/yudixz](https://www.linkedin.com/in/yudixz/)
+- Portfólio: [yudisites.netlify.app](https://yudisites.netlify.app/)

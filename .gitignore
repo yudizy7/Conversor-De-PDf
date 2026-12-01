@@ -1,6 +1,22 @@
+# Ambiente virtual e cache do Python
 .venv/
+venv/
 __pycache__/
 *.py[cod]
+
+# Saída do PyInstaller
 /build/
 /dist/
+
+# Imagens geradas pelo conversor
 /imagens/
+
+# Binários (o executável oficial fica nas Releases e em downloads/)
+*.exe
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
